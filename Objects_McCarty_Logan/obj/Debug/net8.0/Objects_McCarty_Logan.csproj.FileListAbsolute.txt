@@ -1,0 +1,14 @@
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\bin\Debug\net8.0\Objects_McCarty_Logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\bin\Debug\net8.0\Objects_McCarty_Logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\bin\Debug\net8.0\Objects_McCarty_Logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\bin\Debug\net8.0\Objects_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\bin\Debug\net8.0\Objects_McCarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\refint\Objects_McCarty_Logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\Objects_McCarty_Logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Objects_McCarty_Logan\Objects_McCarty_Logan\obj\Debug\net8.0\ref\Objects_McCarty_Logan.dll
